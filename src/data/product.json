@@ -1,0 +1,501 @@
+{
+  "name": "Flora Liv",
+  "brand": "FuXion",
+  "fullName": "Flora Liv de FuXion",
+  "sku": "142953",
+  "gtin": "",
+  "tagline": "Bebida instantánea en polvo a base de pulpa de granadilla, aguaymanto, fibra prebiótica de inulina de achicoria y 10 mil millones de cultivos probióticos",
+  "taglineEn": "Instant functional powder drink with freeze-dried passion fruit (granadilla), goldenberry (aguaymanto), prebiotic chicory inulin fiber, and 10 billion live probiotic cultures",
+  "packDescription": "Mezcla en polvo para preparar bebida instantánea a base de pulpa de granadilla, aguaymanto, fibra prebiótica (inulina de achicoria) y cultivos probióticos (Lactobacillus casei, Lactobacillus acidophilus, Bifidobacterium bifidum), enriquecida con hierro y zinc, endulzada con estevia",
+  "packDescriptionEn": "Functional symbiotic powder blend with passion fruit pulp, goldenberry, prebiotic chicory inulin fiber, and 10 billion CFU probiotic cultures (Lactobacillus casei, Lactobacillus acidophilus, Bifidobacterium bifidum), enriched with iron and zinc, sweetened with stevia",
+  "flavor": "Sabor granadilla (passion fruit / granadilla flavor)",
+  "flavorEn": "Natural passion fruit (granadilla) flavor",
+  "presentation": "Doypack de 28 sticks × 5 g",
+  "presentationEn": "Box / Doypack of 28 sticks × 5 g",
+  "netWeight": "140 g",
+  "sachets": 28,
+  "sachetGrams": 5,
+  "probioticsCfu": "10 mil millones (10 × 10⁹ UFC)",
+  "probioticsCfuEn": "10 Billion CFU (10 × 10⁹ CFU)",
+  "price": 154,
+  "currency": "PEN",
+  "formattedPrice": "S/ 154.00",
+  "pricePerSachet": 5.5,
+  "formattedPricePerSachet": "S/ 5.50",
+  "points": 24,
+  "priceValidFrom": "2026-11-26",
+  "priceVerified": "2026-11-26",
+  "shopUrl": "https://carlos-lingan.site.fuxion.com/producto/flora-liv/",
+  "countries": [
+    {
+      "code": "PE",
+      "flag": "🇵🇪",
+      "name": "Perú",
+      "nameEn": "Peru",
+      "sku": "142953",
+      "presentation": "Doypack 28 sticks × 5 g (140 g)",
+      "presentationEn": "Doypack 28 sticks × 5 g (140 g)",
+      "sticks": 28,
+      "price": 154,
+      "currency": "PEN",
+      "formattedPrice": "S/ 154.00",
+      "perStick": "S/ 5.50",
+      "points": 24,
+      "inStock": true,
+      "main": true,
+      "shopUrl": "https://carlos-lingan.site.fuxion.com/producto/flora-liv/",
+      "countryShopUrl": "https://carlos-lingan.site.fuxion.com/pe/producto/flora-liv/"
+    },
+    {
+      "code": "CO",
+      "flag": "🇨🇴",
+      "name": "Colombia",
+      "nameEn": "Colombia",
+      "sku": "147559",
+      "presentation": "Doypack 28 sticks × 5 g (140 g)",
+      "presentationEn": "Doypack 28 sticks × 5 g (140 g)",
+      "sticks": 28,
+      "price": 165700,
+      "currency": "COP",
+      "formattedPrice": "$ 165.700 COP",
+      "perStick": "$ 5.918 COP",
+      "points": 24,
+      "inStock": true,
+      "main": false,
+      "shopUrl": "https://carlos-lingan.site.fuxion.com/co/producto/flora-liv/",
+      "countryShopUrl": "https://carlos-lingan.site.fuxion.com/co/producto/flora-liv/",
+      "altPresentation": {
+        "sku": "149132",
+        "presentation": "Doypack 7 sticks × 5 g (35 g)",
+        "presentationEn": "Doypack 7 sticks × 5 g (35 g)",
+        "sticks": 7,
+        "price": 46400,
+        "formattedPrice": "$ 46.400 COP",
+        "perStick": "$ 6.629 COP",
+        "shopUrl": "https://carlos-lingan.site.fuxion.com/co/producto/flora-liv-149132/"
+      }
+    },
+    {
+      "code": "US",
+      "flag": "🇺🇸",
+      "name": "Estados Unidos",
+      "nameEn": "United States",
+      "sku": "147373",
+      "presentation": "Caja 28 sticks × 5 g (140 g)",
+      "presentationEn": "Box 28 sticks × 5 g (140 g)",
+      "sticks": 28,
+      "price": 53,
+      "currency": "USD",
+      "formattedPrice": "$ 53.00 USD",
+      "perStick": "$ 1.89 USD",
+      "points": 24,
+      "inStock": true,
+      "main": false,
+      "shopUrl": "https://carlos-lingan.site.fuxion.com/us/producto/flora-liv/",
+      "countryShopUrl": "https://carlos-lingan.site.fuxion.com/us/producto/flora-liv/"
+    },
+    {
+      "code": "MX",
+      "flag": "🇲🇽",
+      "name": "México",
+      "nameEn": "Mexico",
+      "sku": "143870",
+      "presentation": "Caja 28 sticks × 5 g (140 g)",
+      "presentationEn": "Box 28 sticks × 5 g (140 g)",
+      "sticks": 28,
+      "price": 950,
+      "currency": "MXN",
+      "formattedPrice": "$ 950.00 MXN",
+      "perStick": "$ 33.93 MXN",
+      "points": 24,
+      "inStock": true,
+      "main": false,
+      "shopUrl": "https://carlos-lingan.site.fuxion.com/mx/producto/flora-liv/",
+      "countryShopUrl": "https://carlos-lingan.site.fuxion.com/mx/producto/flora-liv/"
+    },
+    {
+      "code": "EC",
+      "flag": "🇪🇨",
+      "name": "Ecuador",
+      "nameEn": "Ecuador",
+      "sku": "147566",
+      "presentation": "Doypack 28 sticks × 5 g (140 g)",
+      "presentationEn": "Doypack 28 sticks × 5 g (140 g)",
+      "sticks": 28,
+      "price": 51.3,
+      "currency": "USD",
+      "formattedPrice": "$ 51.30 USD",
+      "perStick": "$ 1.83 USD",
+      "points": 24,
+      "inStock": true,
+      "main": false,
+      "shopUrl": "https://carlos-lingan.site.fuxion.com/ec/producto/flora-liv/",
+      "countryShopUrl": "https://carlos-lingan.site.fuxion.com/ec/producto/flora-liv/"
+    },
+    {
+      "code": "GT",
+      "flag": "🇬🇹",
+      "name": "Guatemala",
+      "nameEn": "Guatemala",
+      "sku": "145746",
+      "presentation": "Caja 28 sticks × 5 g (140 g)",
+      "presentationEn": "Box 28 sticks × 5 g (140 g)",
+      "sticks": 28,
+      "price": 375,
+      "currency": "GTQ",
+      "formattedPrice": "Q 375.00 GTQ",
+      "perStick": "Q 13.39 GTQ",
+      "points": 24,
+      "inStock": true,
+      "main": false,
+      "shopUrl": "https://carlos-lingan.site.fuxion.com/gt/producto/flora-liv/",
+      "countryShopUrl": "https://carlos-lingan.site.fuxion.com/gt/producto/flora-liv/"
+    }
+  ],
+  "presentations": [
+    {
+      "sku": "142953",
+      "country": "PE",
+      "name": "Perú · Doypack 28 sticks × 5 g",
+      "price": 154,
+      "currency": "PEN",
+      "formattedPrice": "S/ 154.00",
+      "perStick": "S/ 5.50",
+      "points": 24,
+      "inStock": true,
+      "main": true,
+      "shopUrl": "https://carlos-lingan.site.fuxion.com/producto/flora-liv/"
+    },
+    {
+      "sku": "147559",
+      "country": "CO",
+      "name": "Colombia · Doypack 28 sticks × 5 g",
+      "price": 165700,
+      "currency": "COP",
+      "formattedPrice": "$ 165.700 COP",
+      "perStick": "$ 5.918 COP",
+      "points": 24,
+      "inStock": true,
+      "main": false,
+      "shopUrl": "https://carlos-lingan.site.fuxion.com/co/producto/flora-liv/"
+    },
+    {
+      "sku": "149132",
+      "country": "CO",
+      "name": "Colombia · Doypack 7 sticks × 5 g",
+      "price": 46400,
+      "currency": "COP",
+      "formattedPrice": "$ 46.400 COP",
+      "perStick": "$ 6.629 COP",
+      "points": 6,
+      "inStock": true,
+      "main": false,
+      "shopUrl": "https://carlos-lingan.site.fuxion.com/co/producto/flora-liv-149132/"
+    },
+    {
+      "sku": "147373",
+      "country": "US",
+      "name": "USA · Caja 28 sticks × 5 g",
+      "price": 53,
+      "currency": "USD",
+      "formattedPrice": "$ 53.00 USD",
+      "perStick": "$ 1.89 USD",
+      "points": 24,
+      "inStock": true,
+      "main": false,
+      "shopUrl": "https://carlos-lingan.site.fuxion.com/us/producto/flora-liv/"
+    },
+    {
+      "sku": "143870",
+      "country": "MX",
+      "name": "México · Caja 28 sticks × 5 g",
+      "price": 950,
+      "currency": "MXN",
+      "formattedPrice": "$ 950.00 MXN",
+      "perStick": "$ 33.93 MXN",
+      "points": 24,
+      "inStock": true,
+      "main": false,
+      "shopUrl": "https://carlos-lingan.site.fuxion.com/mx/producto/flora-liv/"
+    },
+    {
+      "sku": "147566",
+      "country": "EC",
+      "name": "Ecuador · Doypack 28 sticks × 5 g",
+      "price": 51.3,
+      "currency": "USD",
+      "formattedPrice": "$ 51.30 USD",
+      "perStick": "$ 1.83 USD",
+      "points": 24,
+      "inStock": true,
+      "main": false,
+      "shopUrl": "https://carlos-lingan.site.fuxion.com/ec/producto/flora-liv/"
+    },
+    {
+      "sku": "145746",
+      "country": "GT",
+      "name": "Guatemala · Caja 28 sticks × 5 g",
+      "price": 375,
+      "currency": "GTQ",
+      "formattedPrice": "Q 375.00 GTQ",
+      "perStick": "Q 13.39 GTQ",
+      "points": 24,
+      "inStock": true,
+      "main": false,
+      "shopUrl": "https://carlos-lingan.site.fuxion.com/gt/producto/flora-liv/"
+    }
+  ],
+  "images": {
+    "hero": "/img/producto/flora-liv-fuxion-bodegon-principal.webp",
+    "hero400": "/img/producto/flora-liv-fuxion-bodegon-principal-400.webp",
+    "pack28": "/img/producto/flora-liv-fuxion-doypack-28-sticks.webp",
+    "pack28Glass": "/img/producto/flora-liv-fuxion-bodegon-principal.webp",
+    "box28": "/img/producto/flora-liv-fuxion-caja-28-sticks.webp",
+    "pack7Co": "/img/producto/flora-liv-fuxion-doypack-7-sticks-co.webp",
+    "label": "/img/producto/flora-liv-informacion-nutricional-etiqueta.webp",
+    "lifestyle": "/img/producto/flora-liv-fuxion-bodegon-principal.webp",
+    "seals": "/img/producto/sellos-fuxion.webp",
+    "qualitySeal": "/img/producto/sello-calidad-garantizada.webp"
+  },
+  "officialImage": "/img/producto/flora-liv-fuxion-doypack-28-sticks.webp",
+  "labelImage": "/img/producto/flora-liv-informacion-nutricional-etiqueta.webp",
+  "video": {
+    "provider": "Vimeo",
+    "id": "250346688",
+    "embedUrl": "https://player.vimeo.com/video/250346688",
+    "contentUrl": "https://vimeo.com/250346688",
+    "title": "Flora Liv de FuXion – video oficial",
+    "titleEn": "Flora Liv by FuXion – Official Video",
+    "note": "Video oficial de FuXion alojado en Vimeo"
+  },
+  "line": "Línea Limpieza y Detox · Sistema Base Regeneración de Flora",
+  "lineEn": "Cleanse & Detox Line · Core Gut Flora Regeneration System",
+  "packClaims": [
+    "10 mil millones de bacterias probióticas",
+    "Fibra prebiótica (inulina de achicoria)",
+    "Pulpa de granadilla liofilizada",
+    "Extracto de aguaymanto (Physalis peruviana)",
+    "Hierro y Zinc biodisponibles",
+    "Endulzado con estevia (0 g azúcares añadidos)"
+  ],
+  "packClaimsEn": [
+    "10 billion live probiotic bacteria (CFU)",
+    "Prebiotic chicory root inulin fiber",
+    "Freeze-dried passion fruit (granadilla) pulp",
+    "Goldenberry (Physalis peruviana) extract",
+    "Bioavailable Iron and Zinc",
+    "Sweetened with stevia (0 g added sugars)"
+  ],
+  "seals": [
+    "No GMO",
+    "Sin azúcares añadidos (0 g)",
+    "Sin gluten",
+    "Sin lactosa",
+    "Bajo en sodio",
+    "Clean Label"
+  ],
+  "sealsEn": [
+    "Non-GMO",
+    "Zero Added Sugars (0 g)",
+    "Gluten-Free",
+    "Lactose-Free",
+    "Low Sodium",
+    "Clean Label"
+  ],
+  "officialBenefits": [
+    "Regenerar y equilibrar la flora intestinal, necesaria para la correcta asimilación de los nutrientes.",
+    "Mantener activo tu sistema de defensa.",
+    "Prevenir y corregir trastornos digestivos.",
+    "Recuperar la flora intestinal luego de tratamientos médicos o antibióticos que alteran el ecosistema intestinal."
+  ],
+  "officialBenefitsEn": [
+    "Regenerate and balance the gut microbiota required for proper nutrient assimilation.",
+    "Support and keep your natural immune defense system active.",
+    "Help prevent everyday digestive discomfort.",
+    "Restore gut flora diversity after antibiotic or medication treatments that disrupt the intestinal ecosystem."
+  ],
+  "officialDescription": "Bacterias probióticas cuya acción en el intestino se potencia con la ayuda de la fibra prebiótica (inulina de achicoria), pulpa de granadilla, aguaymanto, así como las vitaminas y minerales que contiene.",
+  "officialDescriptionEn": "Live probiotic bacteria whose intestinal action is enhanced by prebiotic chicory inulin fiber, freeze-dried granadilla pulp, goldenberry (aguaymanto), and essential micronutrients.",
+  "officialRestrictions": "Preparar siempre en agua fría o al tiempo (nunca en agua hirviendo para proteger los cultivos probióticos vivos). Elaborado en equipos donde se procesan derivados lácteos y soya.",
+  "officialRestrictionsEn": "Always dissolve in cold or room-temperature water (never boiling water, to protect live probiotic cultures). Manufactured on equipment that also processes dairy and soy derivatives.",
+  "preparation": {
+    "serving": "1 stick (5 g)",
+    "water": "180 ml (1 vaso) de agua fría o al tiempo",
+    "waterEn": "180 ml (6 oz glass) of cold or room-temperature water",
+    "steps": [
+      "Sirve 180 ml (1 vaso) de agua fría o al tiempo (nunca agua caliente ni hirviendo).",
+      "Vierte el contenido completo de 1 stick (5 g) de Flora Liv en el vaso o shaker.",
+      "Revuelve o agita bien hasta disolver por completo y consúmelo recién preparado."
+    ],
+    "stepsEn": [
+      "Pour 180 ml (6 oz) of cold or room-temperature water into a glass or shaker (never hot or boiling water).",
+      "Empty the entire contents of 1 stick (5 g) of Flora Liv into the water.",
+      "Stir or shake thoroughly until dissolved and drink immediately."
+    ],
+    "labelText": "Disolver el contenido de un stick (5 g) en un vaso (180 ml) de agua fría, y revolver bien. Una vez preparado consumir en su totalidad. Conservar en un lugar fresco y seco.",
+    "labelTextEn": "Dissolve the contents of one stick (5 g) in a glass (180 ml) of cold water and stir well. Consume entirely once prepared. Store in a cool, dry place.",
+    "storage": "Conservar en un lugar fresco y seco, protegido del calor directo."
+  },
+  "nutrition": {
+    "servingSize": "5 g (1 stick para diluir en 1 vaso de 180 ml de agua fría)",
+    "servingsPerPack": 28,
+    "per100ml": {
+      "kcal": 10.6,
+      "kj": 44.3,
+      "fat": 0.0,
+      "satFat": 0.0,
+      "transFat": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 4.7,
+      "carbs": 2.5,
+      "fiber": 1.1,
+      "sugars": 0.2,
+      "addedSugars": 0.0,
+      "protein": 0.1,
+      "ironMg": 1.28,
+      "zincMg": 1.28
+    },
+    "perServing": {
+      "kcal": 19.0,
+      "kj": 79.8,
+      "fat": 0.0,
+      "satFat": 0.0,
+      "transFat": 0.0,
+      "cholesterolMg": 0.0,
+      "sodiumMg": 8.5,
+      "carbs": 4.5,
+      "fiber": 1.9,
+      "sugars": 0.3,
+      "addedSugars": 0.0,
+      "protein": 0.2,
+      "ironMg": 2.3,
+      "zincMg": 2.3
+    },
+    "dailyValuePct": {
+      "kcal": 1.0,
+      "fat": 0,
+      "satFat": 0,
+      "cholesterol": 0,
+      "sodium": 0.4,
+      "carbs": 1.6,
+      "fiber": 7.6,
+      "addedSugars": 0,
+      "protein": 0.4,
+      "iron": 16.4,
+      "zinc": 20.9
+    },
+    "dvBasis": "Valores diarios basados en una dieta de 2000 kcal (8380 kJ) para mayores de 4 años según CODEX / FDA",
+    "fusionGrams": 5.0,
+    "labelVersion": "Información nutricional oficial FuXion (ficha IN_PE_6778, enero 2024)"
+  },
+  "ingredients": [
+    {
+      "name": "Mix de cultivos probióticos (Lactobacillus casei, Lactobacillus acidophilus, Bifidobacterium bifidum — 10 × 10⁹ UFC)",
+      "nameEn": "Probiotic Culture Blend (Lactobacillus casei, Lactobacillus acidophilus, Bifidobacterium bifidum — 10 × 10⁹ CFU)",
+      "slug": "cultivos-probioticos",
+      "role": "10 mil millones de bacterias probióticas liofilizadas por stick para regenerar y equilibrar la microbiota intestinal",
+      "roleEn": "10 billion freeze-dried live probiotic bacteria per stick to replenish and balance gut microbiota"
+    },
+    {
+      "name": "Fibra de inulina de achicoria (Cichorium intybus)",
+      "nameEn": "Chicory Root Inulin Fiber (Cichorium intybus)",
+      "slug": "inulina-de-achicoria",
+      "role": "Fibra soluble prebiótica que sirve de sustrato selectivo (alimento) para las bacterias benéficas en el colon",
+      "roleEn": "Soluble prebiotic fiber that acts as selective nourishment for beneficial bacteria in the colon"
+    },
+    {
+      "name": "Pulpa de granadilla liofilizada (Passiflora ligularis)",
+      "nameEn": "Freeze-Dried Passion Fruit / Granadilla Pulp (Passiflora ligularis)",
+      "slug": "granadilla",
+      "role": "Fruta andina tradicionalmente suave para la mucosa digestiva; aporta sabor natural, mucílagos y polifenoles",
+      "roleEn": "Andean fruit traditionally gentle on the digestive mucosa; provides natural flavor, mucilage, and polyphenols"
+    },
+    {
+      "name": "Extracto de aguaymanto deshidratado (Physalis peruviana)",
+      "nameEn": "Dehydrated Goldenberry / Aguaymanto Extract (Physalis peruviana)",
+      "slug": "aguaymanto",
+      "role": "Superfruta andina rica en carotenoides, compuestos antioxidantes y notas cítricas naturales",
+      "roleEn": "Andean super-fruit rich in carotenoids, antioxidant compounds, and bright citrus notes"
+    },
+    {
+      "name": "Hierro (bisglicinato / fumarato ferroso biodisponible)",
+      "nameEn": "Bioavailable Iron (2.3 mg · 16% DV)",
+      "slug": "hierro",
+      "role": "Mineral esencial: 2.3 mg por porción (16.4 % del Valor Diario recomendado)",
+      "roleEn": "Essential trace mineral: 2.3 mg per serving (16.4% Daily Value)"
+    },
+    {
+      "name": "Zinc (2.3 mg · 21% VD)",
+      "nameEn": "Bioavailable Zinc (2.3 mg · 21% DV)",
+      "slug": "zinc",
+      "role": "Micronutriente clave para la integridad de la barrera epitelial intestinal y la función del sistema inmune",
+      "roleEn": "Key micronutrient for intestinal epithelial barrier integrity and immune function"
+    },
+    {
+      "name": "Tapioca en polvo y cáscara de arroz",
+      "nameEn": "Tapioca Powder & Rice Hull Carrier",
+      "slug": "tapioca",
+      "role": "Matriz vegetal que protege los cultivos liofilizados de la humedad y facilita la disolución en agua fría",
+      "roleEn": "Botanical matrix protecting freeze-dried cultures from moisture and enabling smooth dissolution in cold water"
+    },
+    {
+      "name": "Ácido cítrico y ácido málico",
+      "nameEn": "Citric Acid & Malic Acid",
+      "slug": "acidos-organicos",
+      "role": "Reguladores naturales de acidez que realzan el perfil fresco de la granadilla y el aguaymanto",
+      "roleEn": "Natural acidity regulators enhancing the crisp tropical profile of granadilla and goldenberry"
+    },
+    {
+      "name": "Goma xantán y lecitina de girasol",
+      "nameEn": "Xanthan Gum & Sunflower Lecithin",
+      "slug": "goma-xantan-y-lecitina",
+      "role": "Estabilizante y emulsionante vegetal para cuerpo homogéneo sin grumos",
+      "roleEn": "Plant-based stabilizer and emulsifier for smooth, lump-free texture"
+    },
+    {
+      "name": "Estevia (glicósidos de esteviol de Stevia rebaudiana)",
+      "nameEn": "Stevia Leaf Extract (Steviol Glycosides)",
+      "slug": "estevia",
+      "role": "Edulcorante de origen vegetal sin calorías (0 g de azúcares añadidos)",
+      "roleEn": "Zero-calorie botanical sweetener (0 g added sugars)"
+    },
+    {
+      "name": "Colorante natural cúrcuma / betacaroteno",
+      "nameEn": "Natural Curcumin / Beta-Carotene Color",
+      "slug": "color-natural",
+      "role": "Tono dorado-ámbar natural propio de la granadilla y el aguaymanto",
+      "roleEn": "Natural golden-amber hue matching fresh granadilla and goldenberry"
+    }
+  ],
+  "ingredientsText": "Fibra Prebiótica (Inulina de Achicoria), Pulpa de Granadilla Liofilizada (Passiflora ligularis), Aguaymanto Deshidratado (Physalis peruviana), Mix de Cultivos Probióticos (10 × 10⁹ UFC: Lactobacillus casei, Lactobacillus acidophilus, Bifidobacterium bifidum), Tapioca en Polvo, Ácido Cítrico, Saborizante Natural Granadilla, Espesante (Goma Xantán), Cáscara de Arroz en Polvo, Hierro, Zinc, Edulcorante (Glicósidos de Esteviol de Estevia), Emulsionante (Lecitina de Girasol), Colorante Natural.",
+  "warnings": [
+    "Preparar siempre en agua fría o al tiempo; el agua hirviendo o muy caliente reduce la viabilidad de los cultivos probióticos vivos.",
+    "Elaborado en equipos donde se procesan leche, derivados lácteos, huevos y soya.",
+    "Los productos FuXion son fórmulas alimenticias científicamente desarrolladas que no tratan de curar, tratar ni prevenir alguna enfermedad.",
+    "Los sticks contenidos en este empaque no están etiquetados para su venta individual."
+  ],
+  "notDeclared": [
+    "La proporción individual de cada una de las 3 cepas probióticas (L. casei, L. acidophilus, B. bifidum) dentro del total de 10 mil millones (10 × 10⁹ UFC) no se desglosa por separado en la etiqueta comercial.",
+    "La cantidad exacta en gramos de pulpa de granadilla y aguaymanto por stick no se declara de forma individual; la fibra dietaria total declarada es 1.9 g por porción de 5 g.",
+    "La etiqueta indica 1 stick (5 g) por vaso de 180 ml de agua fría como porción de referencia."
+  ],
+  "registroSanitario": {
+    "value": "P2954223N NAFXBO (Perú DIGESA) · INVIMA RSA-0014825 (Colombia) · FDA Dietary Supplement Facility Registration (EE. UU.)",
+    "source": "Empaque oficial vigente de Flora Liv por país de comercialización",
+    "note": "Verifica siempre el lote, fecha de vencimiento y registro sanitario impreso en el reverso del empaque oficial de tu país."
+  },
+  "manufacturer": {
+    "name": "FuXion Biotech S.A.C.",
+    "address": "Calle Los Eucaliptos Lt. 1 C2, Urb. Santa Genoveva, Lurín, Lima, Perú",
+    "since": "2006",
+    "countries": "Perú, Colombia, Estados Unidos, México, Ecuador, Guatemala y más de 15 mercados internacionales"
+  },
+  "distributor": {
+    "name": "CARLOS LINGAN BORJA",
+    "legalFullName": "CARLOS EDEN LINGAN BORJA",
+    "role": "Distribuidor autorizado independiente FuXion",
+    "city": "Lima, Perú",
+    "email": "info@charlielingan.com",
+    "store": "https://carlos-lingan.site.fuxion.com/producto/flora-liv/"
+  }
+}

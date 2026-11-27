@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "precio-y-donde-comprar",
+    "name": "Precio y Dónde Comprar Flora Liv",
+    "nameEn": "Flora Liv Price & Where to Buy",
+    "short": "Precio y Compra",
+    "shortEn": "Price & Buy",
+    "icon": "tag",
+    "description": "Precios oficiales verificados de Flora Liv en Perú (S/ 154), Colombia ($ 165.700 y 7 sticks $ 46.400), EE. UU. ($ 53), México ($ 950), Ecuador ($ 51.30) y Guatemala (Q 375), envíos, pagos y tienda oficial.",
+    "descriptionEn": "Verified official Flora Liv catalog prices in the USA ($53.00), Peru (S/ 154.00), Colombia ($165,700 COP), Mexico ($950 MXN), Ecuador ($51.30), and Guatemala (Q375), shipping, payment methods, and authenticity."
+  },
+  {
+    "slug": "comparativas-flora-liv",
+    "name": "Comparativas: Flora Liv vs Otros Productos",
+    "nameEn": "Comparisons: Flora Liv vs Alternatives",
+    "short": "Comparativas",
+    "shortEn": "Comparisons",
+    "icon": "atom",
+    "description": "Diferencias claras entre Flora Liv y Prunex1, Liquid Fiber, Alpha Balance, Probix, yogur comercial, kéfir, kombucha y cápsulas probióticas.",
+    "descriptionEn": "Clear side-by-side comparisons between Flora Liv and Prunex1, Liquid Fiber, Alpha Balance, Probix, commercial yogurt, kefir, kombucha, and probiotic capsules."
+  },
+  {
+    "slug": "que-es-flora-liv",
+    "name": "Qué es Flora Liv y Etiqueta Oficial",
+    "nameEn": "What is Flora Liv & Official Label",
+    "short": "Qué es",
+    "shortEn": "What is it",
+    "icon": "leaf",
+    "description": "Análisis completo de Flora Liv según su etiqueta: qué es una bebida simbiótica, qué significan 10 mil millones de UFC, sellos Clean Label, sabor a granadilla y registro sanitario.",
+    "descriptionEn": "Complete label breakdown of Flora Liv: how a symbiotic beverage works, what 10 billion CFU means, Clean Label seals, passion fruit flavor profile, and sanitary registration."
+  },
+  {
+    "slug": "ingredientes-flora-liv",
+    "name": "Ingredientes, Probióticos y Tabla Nutricional",
+    "nameEn": "Ingredients, Probiotics & Nutrition Facts",
+    "short": "Ingredientes",
+    "shortEn": "Ingredients",
+    "icon": "flask",
+    "description": "Guías detalladas sobre Lactobacillus casei, Lactobacillus acidophilus, Bifidobacterium bifidum, inulina de achicoria, granadilla liofilizada, aguaymanto, hierro, zinc, estevia y calorías.",
+    "descriptionEn": "In-depth guides on Lactobacillus casei, Lactobacillus acidophilus, Bifidobacterium bifidum, chicory root inulin, freeze-dried granadilla, goldenberry, iron, zinc, stevia, and calories."
+  },
+  {
+    "slug": "como-preparar-flora-liv",
+    "name": "Cómo Preparar y Tomar Flora Liv",
+    "nameEn": "How to Prepare & Take Flora Liv",
+    "short": "Preparación",
+    "shortEn": "Preparation",
+    "icon": "cup",
+    "description": "Por qué se prepara en 180 ml de agua fría o al tiempo (nunca hirviendo), cómo disolverlo sin grumos, combinaciones, conservación del stick y errores frecuentes.",
+    "descriptionEn": "Why Flora Liv must be mixed in 180 ml of cold or room-temperature water (never boiling), how to dissolve without clumps, storage tips, and common mistakes."
+  },
+  {
+    "slug": "microbiota-y-digestion",
+    "name": "Microbiota Intestinal y Digestión",
+    "nameEn": "Gut Microbiota & Digestive Wellness",
+    "short": "Microbiota",
+    "shortEn": "Microbiota",
+    "icon": "leaf",
+    "description": "Cómo interactúan la fibra prebiótica y los cultivos probióticos en el ecosistema digestivo, gases iniciales, acidez, pesadez y asimilación de nutrientes.",
+    "descriptionEn": "How prebiotic fiber and probiotic cultures interact in the digestive ecosystem, initial fermentation gas, bloating, heaviness, and nutrient assimilation."
+  },
+  {
+    "slug": "flora-intestinal-y-defensas",
+    "name": "Recuperación Post-Antibióticos y Defensas",
+    "nameEn": "Post-Antibiotic Recovery & Immunity",
+    "short": "Post-Antibióticos",
+    "shortEn": "Immunity & Recovery",
+    "icon": "flask",
+    "description": "Cómo espaciar Flora Liv cuando tomas antibióticos o medicamentos, el rol del 70 % del tejido inmune en la mucosa intestinal y el aporte de zinc y hierro.",
+    "descriptionEn": "How to space Flora Liv around antibiotic courses, the role of gut-associated lymphoid tissue (70% of immune cells), and the contribution of zinc and iron."
+  },
+  {
+    "slug": "rutinas-y-horarios",
+    "name": "Horarios, Rutinas y Estilo de Vida",
+    "nameEn": "Best Time to Take & Daily Routines",
+    "short": "Horarios y Rutinas",
+    "shortEn": "Routines & Timing",
+    "icon": "cup",
+    "description": "Tomar Flora Liv en ayunas vs antes de dormir, con el desayuno, en ayuno intermitente, antes de entrenar, en la oficina y durante viajes nacionales o internacionales.",
+    "descriptionEn": "Taking Flora Liv fasted in the morning vs before bed, with breakfast, during intermittent fasting, around workouts, at the office, and while traveling."
+  },
+  {
+    "slug": "seguridad-y-perfiles",
+    "name": "Perfiles de Usuario, Seguridad y Contraindicaciones",
+    "nameEn": "User Profiles, Safety & Contraindications",
+    "short": "Seguridad y Perfiles",
+    "shortEn": "Safety & Profiles",
+    "icon": "chat",
+    "description": "Flora Liv en adultos mayores, deportistas, intolerantes a la lactosa, celíacos, personas con glucosa elevada, embarazo, lactancia, niños y cuándo consultar al médico.",
+    "descriptionEn": "Flora Liv for seniors, athletes, lactose-intolerant or gluten-free diets, blood sugar considerations, pregnancy, nursing, children, and when to consult a doctor."
+  }
+]
