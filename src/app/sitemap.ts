@@ -14,7 +14,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "politica-editorial",
   ];
 
-  const entries: MetadataRoute.Sitemap = [];
+  const entries: MetadataRoute.Sitemap = [
+    {
+      url: `${SITE_URL}/carlos-eden-lingan-borja/`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.6,
+    },
+  ];
 
   for (const loc of locales) {
     entries.push({

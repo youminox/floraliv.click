@@ -22,7 +22,7 @@ export default function LegalNotice({ locale = "es" }: { locale?: Locale }) {
         {isEn ? (
           <>
             This website (<strong>floraliv.click</strong>) is owned and operated by{" "}
-            <strong>CARLOS LINGAN BORJA</strong>, domiciled in <strong>Lima, Peru</strong>, email:{" "}
+            <strong>CARLOS EDEN LINGAN BORJA</strong>, domiciled in <strong>Lima, Peru</strong>, email:{" "}
             <a href={`mailto:${LEGAL_EMAIL}`} className="font-semibold text-fxblue underline">
               {LEGAL_EMAIL}
             </a>
@@ -32,7 +32,7 @@ export default function LegalNotice({ locale = "es" }: { locale?: Locale }) {
         ) : (
           <>
             Esta web (<strong>floraliv.click</strong>) pertenece y es operada por{" "}
-            <strong>CARLOS LINGAN BORJA</strong>, domiciliado en <strong>Lima, Perú</strong>, correo
+            <strong>CARLOS EDEN LINGAN BORJA</strong>, domiciliado en <strong>Lima, Perú</strong>, correo
             electrónico:{" "}
             <a href={`mailto:${LEGAL_EMAIL}`} className="font-semibold text-fxblue underline">
               {LEGAL_EMAIL}

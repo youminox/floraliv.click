@@ -4,7 +4,6 @@ import BuyLink from "@/components/BuyLink";
 import {
   SITE_URL,
   LEGAL_OWNER,
-  LEGAL_FULL_NAME,
   LEGAL_LOCATION,
   LEGAL_EMAIL,
   product,
@@ -63,8 +62,7 @@ export default async function SobreElDistribuidorPage({
       <h2>{isEn ? "Verified Distributor Details" : "Datos verificados del distribuidor"}</h2>
       <ul>
         <li>
-          <strong>{isEn ? "Name:" : "Nombre completo:"}</strong> {LEGAL_OWNER} (
-          {LEGAL_FULL_NAME})
+          <strong>{isEn ? "Name:" : "Nombre completo:"}</strong> {LEGAL_OWNER}
         </li>
         <li>
           <strong>{isEn ? "Status:" : "Relación con FuXion:"}</strong>{" "}
@@ -90,8 +88,8 @@ export default async function SobreElDistribuidorPage({
       <h2>{isEn ? "Official Store Coverage in 6 Countries" : "Cobertura oficial en 6 países"}</h2>
       <p>
         {isEn
-          ? "Through the official FuXion e-commerce system, Carlos Lingan Borja's distributor store fulfills orders directly from FuXion warehouses in Peru, Colombia, the United States, Mexico, Ecuador, and Guatemala:"
-          : "A través del sistema oficial de comercio electrónico de FuXion, la tienda del distribuidor Carlos Lingan Borja despacha directamente desde los almacenes de FuXion en Perú, Colombia, Estados Unidos, México, Ecuador y Guatemala:"}
+          ? "Through the official FuXion e-commerce system, Carlos Eden Lingan Borja's distributor store fulfills orders directly from FuXion warehouses in Peru, Colombia, the United States, Mexico, Ecuador, and Guatemala:"
+          : "A través del sistema oficial de comercio electrónico de FuXion, la tienda del distribuidor Carlos Eden Lingan Borja despacha directamente desde los almacenes de FuXion en Perú, Colombia, Estados Unidos, México, Ecuador y Guatemala:"}
       </p>
       <ul>
         {product.countries.map((c) => (

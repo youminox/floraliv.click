@@ -73,6 +73,12 @@ export default function Header({
   }, [locale]);
 
   const switchLangPath = (targetLocale: "es" | "en") => {
+    if (
+      pathname === "/carlos-eden-lingan-borja" ||
+      pathname === "/carlos-eden-lingan-borja/"
+    ) {
+      return `/${targetLocale}/carlos-eden-lingan-borja/`;
+    }
     if (pathname.startsWith("/es/") || pathname === "/es") {
       const rest = pathname.slice(3) || "/";
       if (rest.startsWith("/comprar-flora-liv")) return "/en/buy-flora-liv/";

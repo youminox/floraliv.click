@@ -110,12 +110,12 @@ export default function Footer({ locale = "es" }: { locale?: Locale }) {
               {isEn ? LEGAL_LINE_EN : LEGAL_LINE}.
             </strong>{" "}
             {isEn
-              ? `This website (floraliv.click) is operated by CARLOS LINGAN BORJA, domiciled in Lima, Peru (contact email: ${LEGAL_EMAIL}). It is an independent informational portal of an authorized FuXion distributor and not the corporate website of FuXion Biotech S.A.C. All purchases are processed directly on the official FuXion store (carlos-lingan.site.fuxion.com).`
-              : `Esta web (floraliv.click) pertenece a CARLOS LINGAN BORJA, domiciliado en Lima, Perú (correo de contacto: ${LEGAL_EMAIL}). Este sitio no es la web corporativa de FuXion ni de FuXion Biotech S.A.C.; es un portal informativo de un distribuidor independiente autorizado. Las compras se procesan directamente en la tienda oficial FuXion del distribuidor (carlos-lingan.site.fuxion.com).`}
+              ? `floraliv.click is an independent informational portal of an authorized FuXion distributor domiciled in Lima, Peru (contact email: ${LEGAL_EMAIL}) and not the corporate website of FuXion Biotech S.A.C. All purchases are processed directly on the official FuXion store (carlos-lingan.site.fuxion.com).`
+              : `floraliv.click no es la web corporativa de FuXion ni de FuXion Biotech S.A.C.; es un portal informativo de un distribuidor independiente autorizado domiciliado en Lima, Perú (correo de contacto: ${LEGAL_EMAIL}). Las compras se procesan directamente en la tienda oficial FuXion del distribuidor (carlos-lingan.site.fuxion.com).`}
           </p>
           <p className="mt-2">
             {isEn
-              ? "Affiliate & Commercial Disclosure: As an independent authorized FuXion distributor, Carlos Lingan Borja earns a commission on purchases made through the official store links on this site, at no extra cost to you."
+              ? "Affiliate & Commercial Disclosure: As an independent authorized FuXion distributor, Carlos Eden Lingan Borja earns a commission on purchases made through the official store links on this site, at no extra cost to you."
               : "Divulgación comercial y de afiliado (Ley N.º 29571, Código de Protección y Defensa del Consumidor / FTC Guidelines): el distribuidor recibe una comisión por las compras realizadas a través de los enlaces hacia carlos-lingan.site.fuxion.com, sin costo adicional para el comprador."}
           </p>
           <p className="mt-2">
@@ -129,14 +129,43 @@ export default function Footer({ locale = "es" }: { locale?: Locale }) {
 
       <div className="mt-8 border-t border-white/10">
         <div className="wrap flex flex-col gap-3 py-6 text-xs text-white/55 md:flex-row md:items-center md:justify-between">
-          <p>
-            © 2026 floraliv.click · CARLOS LINGAN BORJA (Lima, Perú ·{" "}
-            <a href={`mailto:${LEGAL_EMAIL}`} className="underline hover:text-white">
-              {LEGAL_EMAIL}
-            </a>
-            )
-          </p>
+          <div className="space-y-1">
+            <p className="text-white/85">
+              {isEn ? (
+                <>
+                  This website is owned by{" "}
+                  <Link
+                    href="/carlos-eden-lingan-borja/"
+                    className="font-semibold text-fxlime underline decoration-fxlime/50 underline-offset-2 hover:text-white"
+                  >
+                    CARLOS EDEN LINGAN BORJA
+                  </Link>
+                  .
+                </>
+              ) : (
+                <>
+                  Esta web es Propiedad de{" "}
+                  <Link
+                    href="/carlos-eden-lingan-borja/"
+                    className="font-semibold text-fxlime underline decoration-fxlime/50 underline-offset-2 hover:text-white"
+                  >
+                    CARLOS EDEN LINGAN BORJA
+                  </Link>
+                  .
+                </>
+              )}
+            </p>
+            <p>
+              © 2026 floraliv.click · Lima, Perú ·{" "}
+              <a href={`mailto:${LEGAL_EMAIL}`} className="underline hover:text-white">
+                {LEGAL_EMAIL}
+              </a>
+            </p>
+          </div>
           <nav className="flex flex-wrap gap-x-5 gap-y-2" aria-label="Legal">
+            <Link href="/carlos-eden-lingan-borja/" className="hover:text-white">
+              {isEn ? "Site Owner" : "Titular de la web"}
+            </Link>
             <Link href={`/${locale}/sobre-el-distribuidor/`} className="hover:text-white">
               {isEn ? "About the Distributor" : "Sobre el distribuidor"}
             </Link>

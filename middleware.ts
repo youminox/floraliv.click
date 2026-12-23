@@ -51,11 +51,13 @@ function detectLocale(req: NextRequest): "es" | "en" {
 export function middleware(req: NextRequest) {
   const { pathname } = req.nextUrl;
 
-  // Skip static assets, API, images, robots, sitemap
+  // Skip static assets, API, images, robots, sitemap, and canonical owner page
   if (
     pathname.startsWith("/_next") ||
     pathname.startsWith("/api") ||
     pathname.startsWith("/img") ||
+    pathname === "/carlos-eden-lingan-borja" ||
+    pathname === "/carlos-eden-lingan-borja/" ||
     pathname.includes(".")
   ) {
     return NextResponse.next();

@@ -3,7 +3,6 @@ import SimplePage from "@/components/SimplePage";
 import {
   SITE_URL,
   LEGAL_OWNER,
-  LEGAL_FULL_NAME,
   LEGAL_LOCATION,
   LEGAL_EMAIL,
   product,
@@ -26,8 +25,8 @@ export async function generateMetadata({
       ? "Legal Notice & Terms of Use | floraliv.click"
       : "Aviso Legal y Condiciones de Uso | floraliv.click",
     description: isEn
-      ? `Legal notice and ownership of floraliv.click: CARLOS LINGAN BORJA, domiciled in Lima, Peru (${LEGAL_EMAIL}).`
-      : `Aviso legal, titularidad e información del sitio floraliv.click: CARLOS LINGAN BORJA, domiciliado en Lima, Perú (${LEGAL_EMAIL}).`,
+      ? `Legal notice and ownership of floraliv.click: CARLOS EDEN LINGAN BORJA, domiciled in Lima, Peru (${LEGAL_EMAIL}).`
+      : `Aviso legal, titularidad e información del sitio floraliv.click: CARLOS EDEN LINGAN BORJA, domiciliado en Lima, Perú (${LEGAL_EMAIL}).`,
     alternates: { canonical: `${SITE_URL}/${isEn ? "en" : "es"}/aviso-legal/` },
   };
 }
@@ -57,7 +56,7 @@ export default async function AvisoLegalPage({
       <ul>
         <li>
           <strong>{isEn ? "Owner / Responsible Party:" : "Titular y responsable:"}</strong>{" "}
-          {LEGAL_OWNER} ({LEGAL_FULL_NAME})
+          {LEGAL_OWNER}
         </li>
         <li>
           <strong>{isEn ? "Role:" : "Condición:"}</strong>{" "}

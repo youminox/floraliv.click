@@ -8,14 +8,14 @@ export type Locale = "es" | "en";
 export const SITE_URL = "https://floraliv.click";
 export const SITE_NAME = "Flora Liv · FuXion";
 export const SHOP_URL = product.shopUrl;
-export const LEGAL_OWNER = "CARLOS LINGAN BORJA";
+export const LEGAL_OWNER = "CARLOS EDEN LINGAN BORJA";
 export const LEGAL_FULL_NAME = "CARLOS EDEN LINGAN BORJA";
 export const LEGAL_LOCATION = "Lima, Perú";
 export const LEGAL_EMAIL = "info@charlielingan.com";
 export const LEGAL_LINE =
-  "Distribuidor autorizado independiente: CARLOS LINGAN BORJA, domiciliado en Lima, Perú (info@charlielingan.com)";
+  "Distribuidor autorizado independiente: CARLOS EDEN LINGAN BORJA, domiciliado en Lima, Perú (info@charlielingan.com)";
 export const LEGAL_LINE_EN =
-  "Independent Authorized FuXion Distributor: CARLOS LINGAN BORJA, domiciled in Lima, Peru (info@charlielingan.com)";
+  "Independent Authorized FuXion Distributor: CARLOS EDEN LINGAN BORJA, domiciled in Lima, Peru (info@charlielingan.com)";
 export const NOT_MEDICINE =
   "no es un medicamento; no diagnostica, trata, cura ni previene enfermedades";
 export const NOT_MEDICINE_EN =
@@ -217,8 +217,8 @@ export function getOrganizationLd(locale: Locale = "es") {
     areaServed: ["PE", "CO", "US", "MX", "EC", "GT"],
     description:
       locale === "en"
-        ? "Independent informational guide on Flora Liv by FuXion managed by authorized independent distributor Carlos Lingan Borja in Lima, Peru."
-        : "Guía independiente sobre Flora Liv de FuXion gestionada por el distribuidor autorizado independiente Carlos Lingan Borja en Lima, Perú.",
+        ? "Independent informational guide on Flora Liv by FuXion managed by authorized independent distributor Carlos Eden Lingan Borja in Lima, Peru."
+        : "Guía independiente sobre Flora Liv de FuXion gestionada por el distribuidor autorizado independiente Carlos Eden Lingan Borja en Lima, Perú.",
   };
 }
 
@@ -226,19 +226,20 @@ export function getPersonLd(locale: Locale = "es") {
   return {
     "@type": "Person",
     "@id": `${SITE_URL}/#carlos`,
-    name: LEGAL_OWNER,
-    alternateName: LEGAL_FULL_NAME,
+    name: "Carlos Eden Lingan Borja",
+    alternateName: "Charlie Lingan",
     email: LEGAL_EMAIL,
     jobTitle:
       locale === "en"
-        ? "Independent Authorized FuXion Distributor"
-        : "Distribuidor autorizado independiente FuXion",
+        ? "Owner, Editorial Director & Independent Authorized FuXion Distributor"
+        : "Titular, director editorial y distribuidor autorizado independiente FuXion",
     address: {
       "@type": "PostalAddress",
       addressLocality: "Lima",
       addressCountry: "PE",
     },
-    url: `${SITE_URL}/${locale}/sobre-el-distribuidor/`,
+    url: `${SITE_URL}/carlos-eden-lingan-borja/`,
+    sameAs: ["https://charlielingan.com"],
   };
 }
 
@@ -290,7 +291,7 @@ export function productLd(locale: Locale = "es") {
       priceValidUntil: "2027-12-31",
       seller: {
         "@type": "Organization",
-        name: "Tienda Oficial FuXion – Carlos Lingan Borja",
+        name: "Tienda Oficial FuXion – Carlos Eden Lingan Borja",
         url: c.shopUrl,
       },
       shippingDetails: {

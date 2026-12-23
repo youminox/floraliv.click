@@ -61,8 +61,8 @@ export default async function EnviosPage({
       <h2>{isEn ? "1. Official Fulfillment in 6 Countries" : "1. Despacho oficial en 6 países"}</h2>
       <p>
         {isEn
-          ? "When you click any purchase link on floraliv.click, you buy directly from the official FuXion online store of authorized distributor CARLOS LINGAN BORJA:"
-          : "Al hacer clic en cualquier botón de compra en floraliv.click, realizas tu pedido directamente en la tienda oficial FuXion del distribuidor autorizado CARLOS LINGAN BORJA:"}
+          ? "When you click any purchase link on floraliv.click, you buy directly from the official FuXion online store of authorized distributor CARLOS EDEN LINGAN BORJA:"
+          : "Al hacer clic en cualquier botón de compra en floraliv.click, realizas tu pedido directamente en la tienda oficial FuXion del distribuidor autorizado CARLOS EDEN LINGAN BORJA:"}
       </p>
       <ul>
         {product.countries.map((c) => (
